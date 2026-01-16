@@ -8,6 +8,7 @@ public class Area {
         System.out.println("Ingrese el radio de su circulo");
         radio= sca.nextDouble();
         double total=(radio*radio)*Pi;
+        System.out.println("El area es: "+total);
 
 }
 }
